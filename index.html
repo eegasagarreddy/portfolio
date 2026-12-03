@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070912">
+  <meta name="description" content="Eega Sagar Reddy — Data Science & Software Development 3D Layered Portfolio.">
+  <title>Eega Sagar Reddy — Data Science &amp; Software Development</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231d6b66' stroke='%23fbfaf7' stroke-width='3'/%3E%3Ctext x='32' y='41' font-family='Arial,Helvetica,sans-serif' font-size='25' font-weight='700' text-anchor='middle' fill='%23fbfaf7'%3ESR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="theme-3d.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <section class="t3d-hero" aria-label="Eega Sagar Reddy — 3D Layered Portfolio">
+    <canvas id="t3dWebgl" class="t3d-webgl"></canvas>
+    <div id="t3dSpotlight" class="t3d-spotlight"></div>
+
+    <header class="t3d-topbar">
+      <a class="t3d-brand" href="index.html">
+        <span class="t3d-brand-mark" aria-hidden="true"></span>
+        <span class="t3d-brand-text">
+          <strong>Eega Sagar Reddy</strong>
+          <small>Data Science · Software Development</small>
+        </span>
+      </a>
+
+      <div class="t3d-controls">
+        <button id="t3dReelBtn" type="button" class="t3d-btn">Play 3D Reel</button>
+        <button id="explodeLayersBtn" type="button" class="t3d-btn" aria-pressed="false">Explode 3D Layers</button>
+        <label class="t3d-depth-pill">
+          <span>Depth</span>
+          <input id="depthSlider" type="range" min="0" max="100" value="65" aria-label="3D layer separation depth">
+          <span id="depthValue">65%</span>
+        </label>
+        <a class="t3d-enter-cta" href="home.html">Explore Portfolio →</a>
+      </div>
+    </header>
+
+    <div id="t3dStageWrap" class="t3d-stage-wrap">
+      <div id="t3dRig" class="t3d-rig">
+        <div class="t3d-telemetry">
+          <span class="t3d-telemetry-dot"></span>
+          <span>6-PLANE 3D STAGE</span>
+          <span id="t3dTelemetryReadout" style="color:#2dd4bf;">RX 0.0° · RY 0.0°</span>
+        </div>
+
+        <!-- Plane 1: Architectural Grid -->
+        <div data-depth="-150" class="t3d-plane t3d-grid-plane" aria-hidden="true">
+          <span class="t3d-layer-label" style="top:16px;left:18px;">Z: -150px · Grid</span>
+        </div>
+
+        <!-- Plane 2: Orbital Halo Ring -->
+        <div data-depth="-70" class="t3d-plane t3d-halo-plane" aria-hidden="true">
+          <div class="t3d-halo-ring"></div>
+        </div>
+
+        <!-- Plane 3: Giant Shimmer Headline Behind Portrait -->
+        <div data-depth="-95" class="t3d-plane t3d-headline-back">
+          <span class="t3d-layer-label" style="top:-22px;left:50%;transform:translateX(-50%);">Z: -95px · Display</span>
+          <h1>DESIGN</h1>
+        </div>
+
+        <!-- Plane 4: Cut-Out Portrait -->
+        <div data-depth="0" class="t3d-plane t3d-portrait-plane">
+          <span class="t3d-layer-label" style="top:18px;right:10px;">Z: 0px · Cut-Out Subject</span>
+          <img src="mypic-cutout.png" alt="Cut-out portrait of Eega Sagar Reddy">
+        </div>
+
+        <!-- Plane 5: Foreground Wireframe Echo -->
+        <div data-depth="75" class="t3d-plane t3d-headline-front" aria-hidden="true">
+          <span>DESIGN</span>
+        </div>
+
+        <!-- Plane 6A: Floating Identity Card -->
+        <div data-depth="115" class="t3d-plane t3d-card-left">
+          <div class="t3d-card-kicker">Available for Opportunities · Hyderabad</div>
+          <h2>Eega Sagar Reddy</h2>
+          <p>B.Sc. Data Science &amp; Software Development — turning data, Python, and SQL into practical applications.</p>
+        </div>
+
+        <!-- Plane 6B: Floating Action Card -->
+        <div data-depth="135" class="t3d-plane t3d-card-right">
+          <div>
+            <div class="t3d-card-kicker">Featured Case Studies</div>
+            <h3>MediBook · SplitWise+ · BI</h3>
+            <p>Move cursor to tilt or enter the full multi-page portfolio.</p>
+          </div>
+          <a class="t3d-enter-cta" href="home.html">Enter Full Portfolio →</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="t3d-footer-bar">
+      <span>THINK CLEARLY · BUILD THOUGHTFULLY</span>
+      <span>© 2026 EEGA SAGAR REDDY · MOVE CURSOR TO TILT</span>
+    </footer>
+  </section>
+
+  <script src="theme-3d.js"></script>
+</body>
+</html>

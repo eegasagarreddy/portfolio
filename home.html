@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#776b5d">
+  <meta name="description" content="Eega Sagar Reddy — a digital portfolio covering data science, software development, education, and selected projects.">
+  <title>Overview — Eega Sagar Reddy</title>
+  <meta name="author" content="Eega Sagar Reddy">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Eega Sagar Reddy — Digital Portfolio">
+  <meta property="og:description" content="Eega Sagar Reddy — a digital portfolio covering data science, software development, education, and selected projects.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23776b5d' stroke='%23f5ebeb' stroke-width='3'/%3E%3Ctext x='32' y='41' font-family='Arial,Helvetica,sans-serif' font-size='25' font-weight='700' text-anchor='middle' fill='%23f5ebeb'%3ESR%3C/text%3E%3C/svg%3E">
+  
+  
+
+  
+
+
+  
+
+
+  
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="theme-3d.css">
+</head>
+<body class="v2 portfolio-entered">
+<div class="app-shell">
+<header class="site-header" id="siteHeader">
+      <div class="site-header-inner">
+        <a class="site-brand" href="index.html"  aria-label="Eega Sagar Reddy home">
+          <span class="site-brand-mark">SR</span>
+          <span class="site-brand-text">
+            <strong>Eega Sagar Reddy</strong>
+            <small>Data Science · Software Development</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Portfolio navigation">
+          <a class="nav-link" href="home.html" aria-current="page">Home</a>
+          <a class="nav-link" href="about.html">About Me</a>
+          <a class="nav-link" href="skills.html">Skills</a>
+          <a class="nav-link" href="projects.html">Projects</a>
+          <a class="nav-link" href="education.html">Education</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions" aria-label="Quick actions">
+          <a class="header-contact" href="contact.html">Let’s talk <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </header>
+<div class="main-shell">
+<main class="content-wrap">
+<section class="view is-active" id="view-overview" data-view="overview" aria-labelledby="overview-title">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="hero-topline">
+                <span class="availability">Available for opportunities</span>
+                <span class="hero-reference">PORTFOLIO / 001</span>
+              </div>
+              <div>
+                <div class="eyebrow">A little about what I do</div>
+                <h1 class="hero-title" id="overview-title">Thinking with data.<br><span>Building with purpose.</span></h1>
+                <p class="hero-description">I’m Eega Sagar Reddy, with an academic background in Data Science and an interest in the space where data, software, and thoughtful problem-solving meet. I enjoy understanding a challenge, exploring the right tools, and turning what I learn into useful applications and clear digital experiences.</p>
+                <div class="hero-actions">
+                  <a class="button-primary" href="projects.html">Explore my work <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+                  <a class="button-secondary" href="about.html">About me <svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-side">
+              <div class="identity-panel">
+                <div class="identity-monogram">SR</div>
+                <div>
+                  <h2 class="identity-name">Eega Sagar Reddy</h2>
+                  <p class="identity-subtitle">Data Science · Software Development</p>
+                  <div class="identity-location"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Hyderabad, Telangana, India</div>
+                </div>
+              </div>
+              <div class="quick-facts">
+                <div class="quick-fact"><strong>B.Sc.</strong><span>Data Science</span></div>
+                <div class="quick-fact"><strong>Python</strong><span>Programming focus</span></div>
+                <div class="quick-fact"><strong>SQL</strong><span>Working with data</span></div>
+                <div class="quick-fact"><strong>03</strong><span>Featured case studies</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="layered-showcase" aria-label="3D Layered Portrait Showcase">
+            <div class="layered-header">
+              <div>
+                <div class="section-kicker">Interactive 3D Depth</div>
+                <h2 style="margin:0;font-size:clamp(26px,3.2vw,36px);line-height:1.15;">Stacked in three dimensions</h2>
+              </div>
+              <div class="layered-controls">
+                <button id="explodeLayersBtn" type="button" class="layered-btn" aria-pressed="false">Explode 3D Layers</button>
+                <label class="layered-depth-pill">
+                  <span>Depth</span>
+                  <input id="depthSlider" type="range" min="0" max="100" value="45" aria-label="3D layer separation depth">
+                  <span id="depthValue">45%</span>
+                </label>
+              </div>
+            </div>
+
+            <div id="layeredStageWrapper" class="layered-stage-wrapper">
+              <div id="layeredStage" class="layered-stage">
+                <div data-depth="-90" class="depth-layer layer-backdrop">
+                  <div class="layer-grid-lines"></div>
+                  <span class="layer-tag">Layer 01 · Spatial Grid</span>
+                </div>
+
+                <div data-depth="-25" class="depth-layer layer-headline-wrap">
+                  <div class="layer-headline-solid">DESIGN</div>
+                </div>
+
+                <div data-depth="45" class="depth-layer layer-portrait-wrap">
+                  <img src="mypic-cutout.png" alt="Cut-out portrait of Eega Sagar Reddy" class="layer-portrait-img" style="border:0;box-shadow:none;filter:drop-shadow(0 24px 40px rgba(0,0,0,0.65));">
+                </div>
+
+                <div data-depth="105" class="depth-layer layer-headline-wrap">
+                  <div class="layer-headline-outline">DESIGN</div>
+                </div>
+
+                <div data-depth="135" class="depth-layer layer-float-card layer-card-tl">
+                  <small>Data Science &amp; Dev</small>
+                  <strong>Eega Sagar Reddy</strong>
+                </div>
+
+                <div data-depth="120" class="depth-layer layer-float-card layer-card-bl">
+                  <small>01 / Depth Stack</small>
+                  <strong>Multi-plane CSS 3D</strong>
+                </div>
+
+                <div data-depth="150" class="depth-layer layer-float-card layer-card-br">
+                  <small>Interactive Stage</small>
+                  <strong>Move cursor to tilt</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div><div class="section-kicker">Principles</div><h2>What shapes my work</h2></div>
+            <p>A few principles guide how I approach learning, building, and solving problems.</p>
+          </div>
+          <div class="overview-strip">
+            <article class="overview-card"><div class="card-index">01 / CLARITY</div><h3>Make complexity understandable</h3><p>Break a problem into smaller parts, understand what matters, and build a solution that is easy to use.</p></article>
+            <article class="overview-card"><div class="card-index">02 / EVIDENCE</div><h3>Let the data inform decisions</h3><p>Use structured information, analysis, and careful validation instead of relying only on assumptions.</p></article>
+            <article class="overview-card"><div class="card-index">03 / EXECUTION</div><h3>Turn ideas into working outcomes</h3><p>Learn by building, test the result, improve the details, and keep the end user in mind.</p></article>
+          </div>
+
+          <div class="section-heading">
+            <div><div class="section-kicker">Selected work</div><h2>Projects worth exploring</h2></div>
+            <a class="text-link" href="projects.html">View all projects <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="feature-projects">
+            <article class="feature-project">
+              <div class="feature-project-top"><span>01 / Healthcare</span><span>Operations platform</span></div>
+              <div><h3>MediBook</h3><p>A healthcare administration concept connecting patient scheduling with role-specific workflows for clinic teams.</p><a class="text-link" href="medibook.html">Explore case study <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+            </article>
+            <article class="feature-project">
+              <div class="feature-project-top"><span>02 / Fintech</span><span>Expense management</span></div>
+              <div><h3>SplitWise Plus</h3><p>A Python-based expense-sharing application focused on group balances, settlements, and clear bill summaries.</p><a class="text-link" href="splitwise.html">Explore case study <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+            </article>
+          </div>
+        </section>
+<footer class="page-footer">
+          <span>© <span id="currentYear">2026</span> EEGA SAGAR REDDY</span>
+          <span class="footer-right"><a href="home.html">Back to overview ↑</a><span>DESIGNED WITH INTENTION</span></span>
+        </footer>
+</main>
+</div>
+</div>
+<script>
+(function () {
+  var f = document.getElementById('contactForm');
+  if (f) f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!f.reportValidity()) return;
+    var n = document.getElementById('senderName').value.trim();
+    var m = document.getElementById('senderEmail').value.trim();
+    var t = document.getElementById('senderMessage').value.trim();
+    window.location.href = 'mailto:eegasagarreddy@gmail.com?subject=' + encodeURIComponent('Portfolio enquiry from ' + n) +
+      '&body=' + encodeURIComponent('Name: ' + n + '\nEmail: ' + m + '\n\n' + t);
+  });
+  var stageWrapper = document.getElementById('layeredStageWrapper');
+  var stage = document.getElementById('layeredStage');
+  var depthLayers = document.querySelectorAll('#layeredStage .depth-layer');
+  var explodeBtn = document.getElementById('explodeLayersBtn');
+  var depthSlider = document.getElementById('depthSlider');
+  var depthValue = document.getElementById('depthValue');
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var isExploded = false, depthMult = 0.45, tiltX = 0, tiltY = 0;
+
+  function updateStage() {
+    if (!stage) return;
+    var baseY = isExploded ? -22 : 0;
+    var baseX = isExploded ? 12 : 0;
+    var sc = isExploded ? 0.88 : 1;
+    if (!reducedMotion) {
+      stage.style.transform = 'scale(' + sc + ') rotateX(' + (baseX + tiltX) + 'deg) rotateY(' + (baseY + tiltY) + 'deg)';
+    }
+    var zFac = isExploded ? (1.1 + depthMult * 1.45) : (0.35 + depthMult * 1.15);
+    depthLayers.forEach(function (el) {
+      var bz = parseFloat(el.getAttribute('data-depth') || '0');
+      var z = reducedMotion ? 0 : Math.round(bz * zFac);
+      el.style.transform = 'translateZ(' + z + 'px)';
+    });
+  }
+
+  if (explodeBtn) explodeBtn.addEventListener('click', function () {
+    isExploded = !isExploded;
+    explodeBtn.setAttribute('aria-pressed', String(isExploded));
+    explodeBtn.textContent = isExploded ? 'Collapse 3D Stack' : 'Explode 3D Layers';
+    if (isExploded && parseInt(depthSlider.value, 10) < 70) {
+      depthSlider.value = '85'; depthMult = 0.85; depthValue.textContent = '85%';
+    }
+    updateStage();
+  });
+
+  if (depthSlider) depthSlider.addEventListener('input', function (e) {
+    var v = parseInt(e.target.value, 10);
+    depthMult = v / 100;
+    depthValue.textContent = v + '%';
+    updateStage();
+  });
+
+  if (stageWrapper && !reducedMotion) {
+    stageWrapper.addEventListener('pointermove', function (e) {
+      var r = stageWrapper.getBoundingClientRect();
+      tiltY = ((e.clientX - r.left) / r.width - 0.5) * 16;
+      tiltX = -((e.clientY - r.top) / r.height - 0.5) * 12;
+      updateStage();
+    });
+    stageWrapper.addEventListener('pointerleave', function () {
+      tiltX = 0; tiltY = 0; updateStage();
+    });
+  }
+  updateStage();
+  var y = document.getElementById('currentYear'); if (y) y.textContent = new Date().getFullYear();
+})();
+</script>
+<script src="theme-3d.js"></script>
+</body>
+</html>

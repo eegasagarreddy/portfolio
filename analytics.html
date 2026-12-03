@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#776b5d">
+  <meta name="description" content="Eega Sagar Reddy — a digital portfolio covering data science, software development, education, and selected projects.">
+  <title>Analytics Case Study — Eega Sagar Reddy</title>
+  <meta name="author" content="Eega Sagar Reddy">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Eega Sagar Reddy — Digital Portfolio">
+  <meta property="og:description" content="Eega Sagar Reddy — a digital portfolio covering data science, software development, education, and selected projects.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23776b5d' stroke='%23f5ebeb' stroke-width='3'/%3E%3Ctext x='32' y='41' font-family='Arial,Helvetica,sans-serif' font-size='25' font-weight='700' text-anchor='middle' fill='%23f5ebeb'%3ESR%3C/text%3E%3C/svg%3E">
+  
+  
+
+  
+
+
+  
+
+
+  
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="theme-3d.css">
+</head>
+<body class="v2 portfolio-entered">
+<div class="app-shell">
+<header class="site-header" id="siteHeader">
+      <div class="site-header-inner">
+        <a class="site-brand" href="index.html"  aria-label="Eega Sagar Reddy home">
+          <span class="site-brand-mark">SR</span>
+          <span class="site-brand-text">
+            <strong>Eega Sagar Reddy</strong>
+            <small>Data Science · Software Development</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Portfolio navigation">
+          <a class="nav-link" href="home.html">Home</a>
+          <a class="nav-link" href="about.html">About Me</a>
+          <a class="nav-link" href="skills.html">Skills</a>
+          <a class="nav-link" href="projects.html" aria-current="page">Projects</a>
+          <a class="nav-link" href="education.html">Education</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions" aria-label="Quick actions">
+          <a class="header-contact" href="contact.html">Let’s talk <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </header>
+<div class="main-shell">
+<main class="content-wrap">
+<section class="view is-active" id="view-project-analytics" data-view="project-analytics" aria-labelledby="analytics-title">
+          <a class="case-back" href="projects.html"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to projects</a>
+          <div class="case-hero">
+            <div class="case-meta"><span>CASE STUDY / 03</span><span>·</span><span>Data science</span><span>·</span><span>Analytics and reporting</span></div>
+            <h1 class="case-title" id="analytics-title">Data Analytics & Business Intelligence</h1>
+            <p class="case-summary">A collection of analytics-focused work exploring how raw information can be prepared, examined, and presented in a form that supports better understanding. The emphasis is on data preparation, identifying patterns, and building clear reports.</p>
+            <div class="case-facts">
+              <div class="case-fact"><span>Project area</span><strong>Data analytics</strong></div>
+              <div class="case-fact"><span>Primary focus</span><strong>Insights and reporting</strong></div>
+              <div class="case-fact"><span>Tools referenced</span><strong>Power BI · Pandas</strong></div>
+            </div>
+          </div>
+          <div class="case-content-grid">
+            <div class="case-content-panel"><h2>Analytics workflow</h2><p>The work is centered on transforming datasets into information that can be explored and communicated. A typical workflow includes understanding the dataset, preparing the fields, checking data quality, exploring patterns, and shaping the findings into readable summaries.</p><div class="section-kicker" style="margin-top:25px">Areas of focus</div><ul class="detail-list"><li>Data cleaning and preparation</li><li>Exploratory analysis and pattern identification</li><li>Summary metrics and comparisons</li><li>Dashboard structure and visual reporting</li><li>Communicating findings clearly</li></ul></div>
+            <div class="case-content-panel"><h2>Tools and context</h2><p>Tools referenced across this area include Pandas for data preparation, Power BI for dashboarding, and NoSQL concepts for understanding alternative data storage structures.</p><div class="tech-list"><div class="tech-item">Pandas</div><div class="tech-item">Power BI</div><div class="tech-item">Excel</div><div class="tech-item">NoSQL concepts</div></div><div class="capability-note">Where a specific dataset, dashboard, or measurable result is available, include it here to make the case study more concrete.</div></div>
+          </div>
+        </section>
+<footer class="page-footer">
+          <span>© <span id="currentYear">2026</span> EEGA SAGAR REDDY</span>
+          <span class="footer-right"><a href="home.html">Back to overview ↑</a><span>DESIGNED WITH INTENTION</span></span>
+        </footer>
+</main>
+</div>
+</div>
+<script>
+(function () {
+  var f = document.getElementById('contactForm');
+  if (f) f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!f.reportValidity()) return;
+    var n = document.getElementById('senderName').value.trim();
+    var m = document.getElementById('senderEmail').value.trim();
+    var t = document.getElementById('senderMessage').value.trim();
+    window.location.href = 'mailto:eegasagarreddy@gmail.com?subject=' + encodeURIComponent('Portfolio enquiry from ' + n) +
+      '&body=' + encodeURIComponent('Name: ' + n + '\nEmail: ' + m + '\n\n' + t);
+  });
+  var y = document.getElementById('currentYear'); if (y) y.textContent = new Date().getFullYear();
+})();
+</script>
+<script src="theme-3d.js"></script>
+</body>
+</html>

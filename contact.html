@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#776b5d">
+  <meta name="description" content="Eega Sagar Reddy — a digital portfolio covering data science, software development, education, and selected projects.">
+  <title>Contact — Eega Sagar Reddy</title>
+  <meta name="author" content="Eega Sagar Reddy">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Eega Sagar Reddy — Digital Portfolio">
+  <meta property="og:description" content="Eega Sagar Reddy — a digital portfolio covering data science, software development, education, and selected projects.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23776b5d' stroke='%23f5ebeb' stroke-width='3'/%3E%3Ctext x='32' y='41' font-family='Arial,Helvetica,sans-serif' font-size='25' font-weight='700' text-anchor='middle' fill='%23f5ebeb'%3ESR%3C/text%3E%3C/svg%3E">
+  
+  
+
+  
+
+
+  
+
+
+  
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="theme-3d.css">
+</head>
+<body class="v2 portfolio-entered">
+<div class="app-shell">
+<header class="site-header" id="siteHeader">
+      <div class="site-header-inner">
+        <a class="site-brand" href="index.html"  aria-label="Eega Sagar Reddy home">
+          <span class="site-brand-mark">SR</span>
+          <span class="site-brand-text">
+            <strong>Eega Sagar Reddy</strong>
+            <small>Data Science · Software Development</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Portfolio navigation">
+          <a class="nav-link" href="home.html">Home</a>
+          <a class="nav-link" href="about.html">About Me</a>
+          <a class="nav-link" href="skills.html">Skills</a>
+          <a class="nav-link" href="projects.html">Projects</a>
+          <a class="nav-link" href="education.html">Education</a>
+          <a class="nav-link" href="contact.html" aria-current="page">Contact</a>
+        </nav>
+
+        <div class="header-actions" aria-label="Quick actions">
+          <a class="header-contact" href="contact.html">Let’s talk <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </header>
+<div class="main-shell">
+<main class="content-wrap">
+<section class="view is-active" id="view-contact" data-view="contact" aria-labelledby="contact-title">
+          <div class="eyebrow">06 / Contact</div>
+          <h1 class="page-heading" id="contact-title">Let’s start a useful conversation.</h1>
+          <p class="page-intro">For opportunities, project discussions, or collaborations related to data and software, feel free to reach out through the contact details below.</p>
+
+          <div class="contact-layout">
+            <div class="contact-panel">
+              <div class="section-kicker">Direct contact</div>
+              <h2>Reach me directly.</h2>
+              <p>I welcome conversations about entry-level opportunities, learning, practical projects, and ways to contribute to a team.</p>
+              <div class="contact-methods">
+                <a class="contact-method" href="mailto:eegasagarreddy@gmail.com"><span><span class="contact-method-label">Email</span><strong>eegasagarreddy@gmail.com</strong></span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+                <a class="contact-method" href="tel:+916300212137"><span><span class="contact-method-label">Phone</span><strong>+91 63002 12137</strong></span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+              </div>
+              <div class="contact-location">Based in Amberpet, Hyderabad, Telangana, India.</div>
+            </div>
+
+            <div class="contact-panel">
+              <div class="section-kicker">Send a message</div>
+              <h2>What would you like to discuss?</h2>
+              <p>Complete the fields below. Your default email application will open with the message prepared for you to review and send.</p>
+              <form class="message-form" id="contactForm">
+                <div class="form-field"><label for="senderName">Your name</label><input id="senderName" name="senderName" type="text" placeholder="Enter your name" required></div>
+                <div class="form-field"><label for="senderEmail">Your email</label><input id="senderEmail" name="senderEmail" type="email" placeholder="name@example.com" required></div>
+                <div class="form-field"><label for="senderMessage">Message</label><textarea id="senderMessage" name="senderMessage" placeholder="Write a few lines about your message..." required></textarea></div>
+                <button class="button-primary form-submit" type="submit">Prepare email <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+                <div class="form-help">This form does not store or submit data to a server. It creates a message using your email application.</div>
+              </form>
+            </div>
+          </div>
+        </section>
+<footer class="page-footer">
+          <span>© <span id="currentYear">2026</span> EEGA SAGAR REDDY</span>
+          <span class="footer-right"><a href="home.html">Back to overview ↑</a><span>DESIGNED WITH INTENTION</span></span>
+        </footer>
+</main>
+</div>
+</div>
+<script>
+(function () {
+  var f = document.getElementById('contactForm');
+  if (f) f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!f.reportValidity()) return;
+    var n = document.getElementById('senderName').value.trim();
+    var m = document.getElementById('senderEmail').value.trim();
+    var t = document.getElementById('senderMessage').value.trim();
+    window.location.href = 'mailto:eegasagarreddy@gmail.com?subject=' + encodeURIComponent('Portfolio enquiry from ' + n) +
+      '&body=' + encodeURIComponent('Name: ' + n + '\nEmail: ' + m + '\n\n' + t);
+  });
+  var y = document.getElementById('currentYear'); if (y) y.textContent = new Date().getFullYear();
+})();
+</script>
+<script src="theme-3d.js"></script>
+</body>
+</html>
